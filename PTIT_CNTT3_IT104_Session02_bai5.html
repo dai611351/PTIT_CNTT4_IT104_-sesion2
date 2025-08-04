@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+     let phoneBooks = [];
+function addContacts(name,phone,email) {
+    const contact = {
+        nam: name,
+        phone: phone,
+        email: email,
+    }
+    phoneBooks.push(contact);
+}
+function displayContacts(array) {
+    console.log(" Danh bạ:");
+    array.forEach((contact, index) => {
+        console.log(`${index + 1}. Tên: ${contact.name}, SĐT: ${contact.phone}, Email: ${contact.email}`);
+    });
+} 
+
+addContacts("Anh","08652333333","vanwanhs@gmail.com");
+displayContacts(phoneBooks);
+
+    </script>
+</body>
+</html>

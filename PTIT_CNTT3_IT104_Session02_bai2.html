@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        function greetingWithWeather() {
+            let [city, weather] = arguments;
+            let greeting = `Hello from ${city}!`;
+
+            switch (weather) {
+                case "sunny":
+                    greeting += " Hôm nay trời nắng tuyệt vời";
+                    break;
+                case "rainy":
+                    greeting += "hôm nay trời mauw hãy mang theo ô";
+                    break;
+                case "cloudy":
+                    greeting += " Hôm nay thời tiết không sác định";
+                    break;
+                default:
+                    greeting += "  ";
+            }
+
+
+            return greeting;
+
+
+
+
+        }
+          console.log(greetingWithWeather("Nguyễn An", "sunny"));
+        console.log(greetingWithWeather("Lê Nam", "rainy"));
+        console.log(greetingWithWeather("Hanoi", "cloudy"));
+    </script>
+  
+</body>
+
+</html>
